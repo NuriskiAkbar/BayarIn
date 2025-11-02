@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_textfield">#D9D9D9</color>
+    <color name="white_text">#DBDBDB</color>
+    <color name="red_button">#821F1F</color>
+    <color name="black_item">#495B6B</color>
+    <color name="orange_button">#91400E</color>
+    <color name="blue_button">#0E5891</color>
+    <color name="long_blue_button">#0E5291</color>
+</resources>
